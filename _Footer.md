@@ -1,0 +1,1 @@
+<a href="https://80000hours.org/"><img src="https://80000hours.org/wp-content/uploads/2015/12/og-image1.jpg" width="600px" /> </a> <a href="https://givewell.org/"><img src="https://blog.givewell.org/images/givewell_fb_logo.jpg"  width="600px" /> </a>
