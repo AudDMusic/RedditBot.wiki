@@ -9,3 +9,5 @@ If you're interested in how to do the most good with your career, consider visit
 If you're already donating to highly effective charities or pursuing a high-impact career and would also like to support the bot, you can do that! We spend about $100 per month on the Reddit bot (music recognition costs a lot to run!), and while we are willing and currently able to spend the money, we would appreciate your help. If the community supports the bot at least partially, it would be easier for us to continue its operations.
 
 Again, please first consider donating to [charities recommended by GiveWell](https://www.givewell.org/) or looking into [80,000 Hours](https://80000hours.org/). Seriously, human lives are **much** more important than some random Reddit bot. But if you're already doing that and able to spend additional money so this bot keeps working, here's our Patreon: [patreon.com/audd](https://www.patreon.com/audd).
+
+<a href="https://80000hours.org/"><img src="https://80000hours.org/wp-content/uploads/2015/12/og-image1.jpg" width="600px" /> </a> <a href="https://givewell.org/"><img src="https://blog.givewell.org/images/givewell_fb_logo.jpg"  width="600px" /> </a>
