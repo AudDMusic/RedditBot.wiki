@@ -1,10 +1,26 @@
-We spend around **$600 per month** on the Reddit and Discord bots + Chrome and Firefox extensions (music recognition costs a lot to run!). We would appreciate your help. If the community supports the bots at least partially, it would be much easier for us to continue to operate them.
+Every “What’s that song?” burns real server time. Last month alone, the bill for server runtime for our free bots and extensions climbed to **≈ $600**. We’ve gladly paid it so far, but to keep AudD fast **and** free for casual users, we need a handful of passionate listeners to chip in a few dollars.
 
-If you're able to support us so our bots and extensions keep working, **please donate via Patreon: [patreon.com/audd](https://www.patreon.com/audd)**.
+Why your pledge matters
 
-Thank you!
+* **Keeps the lights on:** Just **0.5% of our users at $5/mo** would fully cover the costs.
+* **Speeds up development:** More patrons = more features (bug fixes, cooler features).
+* **Gives you perks:**
+   * Early access to new tools & beta builds
+   * Patron‑only Discord role & priority support
+   * Your name in our GitHub README as a backer
 
-Or, if you know someone who might want to use API to identify music, please give them a link to audd.io. That'd also be very helpful!
+Right now, we have only $5 per month. Can we bring this to $600?
+
+AudD is lean: no venture funding, no ads, no selling data. Your pledge goes straight to the servers that ID your songs.
+
+# Ready to help?
+
+[Go to our Patreon](https://patreon.com/audd), click **“**[**Join**](https://www.patreon.com/audd/membership)**”**, choose any tier that feels right, and you’re done in 30 seconds. If you can’t pledge, no worries—sharing AudD with a friend who might use our *API* ([audd.io](https://audd.io)) is another huge boost.
+
+Thanks for keeping the music playing,  
+— The AudD Team 🎶
+
+*P.S. You can cancel anytime, but we think you’ll stick around once you see what’s next!*
 
 ___
 
